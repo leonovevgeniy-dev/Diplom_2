@@ -1,4 +1,4 @@
-pytest
-requests
-allure-pytest
-faker
+pytest==8.3.3
+requests==2.31.0
+allure-pytest==2.13.5
+faker==33.1.0
